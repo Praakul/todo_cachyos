@@ -1,0 +1,65 @@
+window {
+    background-color: #000000; /* Pitch black background */
+    color: #cdd6f4;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono Nerd Font', 'JetBrainsMono NF', monospace;
+    padding: 24px;
+}
+
+#header {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: #b4befe; /* Soft lavender accent */
+    letter-spacing: -0.5px;
+}
+
+#edit-btn {
+    background-color: transparent;
+    color: #89b4fa;
+    border: none;
+    font-size: 14px;
+    padding: 0px 4px;
+    box-shadow: none;
+}
+#edit-btn:hover {
+    color: #b4befe;
+}
+
+.section-expander {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f38ba8; /* Red/Pink accent for headings */
+    margin-top: 16px;
+}
+
+.task-box {
+    margin-top: 6px;
+    margin-bottom: 6px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.03);
+    transition: background-color 0.2s, opacity 0.2s;
+}
+.task-box:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+.task-box-done {
+    opacity: 0.6;
+}
+
+.task-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #f38ba8; /* Red for pending */
+    margin-left: 8px;
+}
+.task-label.done {
+    color: #89b4fa; /* Blue for done */
+}
+
+checkbutton {
+    min-height: 24px;
+    min-width: 24px;
+}
