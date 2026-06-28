@@ -10,10 +10,30 @@ window {
 #header {
     font-size: 28px;
     font-weight: 900;
-    margin-bottom: 20px;
     color: #b4befe; /* Soft lavender accent */
     letter-spacing: -0.5px;
 }
+
+switch.filter-switch {
+    background-color: #f38ba8; /* Red for To Do */
+    border: none;
+    box-shadow: none;
+    transition: background-color 0.3s;
+    min-width: 40px;
+    min-height: 22px;
+}
+
+switch.filter-switch:checked {
+    background-color: #89b4fa; /* Blue for Done */
+}
+
+switch.filter-switch slider {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    min-width: 20px;
+    min-height: 20px;
+}
+
 
 #edit-btn {
     background-color: transparent;
@@ -30,7 +50,7 @@ window {
 .section-expander {
     font-size: 18px;
     font-weight: 700;
-    color: #f38ba8; /* Red/Pink accent for headings */
+    color: #ffffff; /* Red/Pink accent for headings */
     margin-top: 16px;
 }
 
