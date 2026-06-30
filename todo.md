@@ -1,18 +1,3 @@
-# Read Projects
-- [ ] Medical Model Calibration
-- [ ] Pose
-- [ ] SORT
-- [ ] AIIMS
-
-# Do Projects
-- [ ] Dr.AI (xAI module or app)
-
-# Daily Ritual
-- [ ] PyTorch
-- [ ] LC 1 
-- [ ] LC 2
-- [ ] Exercise (Alternate Day)
-
 # Convolutions & Modern CNNs
 - [ ] NumPy: Image Convolution using `im2col`
 - [ ] PyTorch: ConvNeXt Block
@@ -63,3 +48,5 @@
 - [ ] Learning Spiral AI
 - [ ] Qure AI
 - [ ] VAL - IISC lab
+
+

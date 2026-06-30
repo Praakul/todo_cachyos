@@ -1,8 +1,7 @@
 window {
-    background-color: #000000; /* Pitch black background */
+    background-color: transparent;
     color: #cdd6f4;
-    border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: none;
     font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono Nerd Font', 'JetBrainsMono NF', monospace;
     padding: 24px;
 }
@@ -42,6 +41,11 @@ switch.filter-switch slider {
     font-size: 14px;
     padding: 0px 4px;
     box-shadow: none;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+.main-header.hovered #edit-btn {
+    opacity: 1;
 }
 #edit-btn:hover {
     color: #b4befe;
@@ -82,4 +86,39 @@ switch.filter-switch slider {
 checkbutton {
     min-height: 24px;
     min-width: 24px;
+}
+
+.move-btn {
+    background-color: transparent;
+    color: #a6adc8;
+    border: none;
+    font-size: 16px;
+    padding: 0px 4px;
+    box-shadow: none;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+.task-box.hovered .move-btn {
+    opacity: 1;
+}
+.move-btn:hover {
+    color: #cba6f7;
+}
+
+.add-btn {
+    background-color: transparent;
+    color: #a6adc8;
+    border: none;
+    font-size: 14px;
+    padding: 2px 6px;
+    box-shadow: none;
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+}
+.section-header.hovered .add-btn,
+.main-header.hovered .add-btn {
+    opacity: 1;
+}
+.add-btn:hover {
+    color: #a6e3a1; /* Green hover */
 }
